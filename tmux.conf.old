@@ -1,0 +1,24 @@
+# how to reset:
+# tmux set -gu default-command
+
+set -g window-status-format "#[bg=gray,fg=black] #I #[bg=colour8,fg=#ffffff] #W "
+
+bind T set -g status
+
+set -g status-style fg=white,bg="#0e1019"
+
+bind r source-file ~/.config/tmux/tmux.conf \; display "[R]"
+
+set -g status-left "#[bg=blue,fg=#0e1019,bold] #S #[bg=#0e1019] "
+
+set -g window-status-current-format "#[bg=blue,fg=#0e1019,bold] #I #[bg=colour8,fg=#ffffff,nobold] #W "
+
+bind I set -g window-status-format "#[bg=gray,fg=black] #I "
+
+bind W set -g window-status-format "#[bg=colour8,fg=#ffffff] #W "
+
+bind F set -g window-status-format "#[bg=gray,fg=black] #I #[bg=colour8,fg=#ffffff] #W "
+
+set -g status-right "#(date)"
+
+set -g status-position top
